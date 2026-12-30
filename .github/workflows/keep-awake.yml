@@ -1,0 +1,11 @@
+name: Keep the portal awake
+# Supabase's free plan switches a project off after about a week without use. This asks it one small question every two days.
+on:
+  schedule:
+    - cron: "17 6 */2 * *"
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -sS --fail-with-body "https://uymcxolwugscmzcggwns.supabase.co/rest/v1/deals?select=id&limit=1" -H "apikey: sb_publishable_K5J1J7kKzE9egKUO7e8BiA_iMy2_bw8"
