@@ -1,0 +1,5 @@
+ThreeUI "Stream Convergence" (adapted, used on ai.html): Copyright (c) 2026 Meng To, MIT licence, https://github.com/MengTo/threeui
+GSAP, ScrollTrigger and SplitText 3.13.0: free under the GSAP standard licence, https://gsap.com/standard-license
+three.js (inside the demo walkthrough): MIT licence
+Fonts: Cormorant Garamond and Jost, SIL Open Font License
+House pictures, film and 3D: made for Vintrell. The house is made up.

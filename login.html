@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Investor login | Vintrell Properties</title><meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="portal.css"></head><body class="p-body">
+
+<div id="door"><div class="p-head"><a class="logo" href="index.html">Vintrell<small>Properties</small></a></div><main class="enter"><div class="box"><h1>Investor login</h1><p class="lead">See the deals we've picked for you, and follow the work on your properties.</p>
+<form id="step1" novalidate><label>Email<input id="email" type="email" autocomplete="email" inputmode="email"></label><button class="btn dark">Email me a code</button></form>
+<form id="step2" novalidate hidden><p style="margin-bottom:16px">We've emailed a code to <b id="sentTo"></b>. Check junk if it isn't there in a minute. You can type the code or tap the link in the email.</p><label>Code<input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="10"></label><button class="btn dark">Sign in</button><p style="margin-top:16px"><button class="quiet" id="again" type="button">Use a different email or send it again</button></p></form>
+<p class="say" id="say" role="status"></p><p class="note">We set your account up once you're a client. Need a hand? Ring <a href="tel:+447379051732">07379 051732</a>.</p></div><div class="pic" role="img" aria-label="Finished living room"></div></main></div>
+<div id="room" hidden><div class="p-head"><a class="logo" href="index.html">Vintrell<small>Properties</small></a><span class="who" id="who"></span><button id="bye" type="button">Sign out</button></div><main class="p-main"><h1 id="hello"></h1><div class="tabs" id="tabs" role="tablist"></div><div class="oops" id="oops" hidden role="alert"><span>We couldn't load everything just now, so something may be missing.</span><button class="quiet" id="retry" type="button">Try again</button></div><div id="view"></div></main></div>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script><script src="portal.js"></script></body></html>
